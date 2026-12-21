@@ -1,0 +1,46 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../brand/olivaw-lockup-project-dark.png">
+  <img src="../brand/olivaw-lockup-project-light.png" alt="Project Olivaw" width="360">
+</picture>
+
+Project Olivaw is a robotics learning and building project by
+[Juan Manuel Young Hoyos](https://github.com/Youngermaster): one person going from a Bluetooth car to
+legged robots, drones and arms, one robot at a time. Firmware is Rust first (esp-hal and Embassy on
+the ESP32 family), and so are the drivers, the SLAM and the telemetry hub. Every robot is designed in
+code, simulated and documented (assembly manual, tutorial video, bill of materials) before it is
+built, and each README says plainly what has been built and what has not.
+
+## Robots
+
+| Repository | What it is |
+| --- | --- |
+| [pendulo](https://github.com/Project-Olivaw/pendulo) | Two-wheel self-balancing robot on stepper motors: filters, PID and LQR derived, simulated and written in Rust |
+| [Lazaro](https://github.com/Project-Olivaw/Lazaro) | Two servos, an IMU and an ESP32-S2: a robot that learned to stand back up by reinforcement learning, run in integer maths |
+| [jansen-walker](https://github.com/Project-Olivaw/jansen-walker) | 3D printed four-leg Jansen-linkage walker: two TT motors, printed chains, ESP32 |
+| [zancudo](https://github.com/Project-Olivaw/zancudo) | Quadruped on twelve serial bus servos: leg kinematics, parametric gaits and a MuJoCo model, in Rust |
+| [olivaw-rover](https://github.com/Project-Olivaw/olivaw-rover) | Four-wheel mapping rover: encoder and gyro odometry with an EKF, lidar and depth camera |
+| [olivaw-drone](https://github.com/Project-Olivaw/olivaw-drone) | Palm-sized ESP32-S3 quadcopter as the bench for a flight controller written from scratch in Rust |
+| [olivaw-minidrone](https://github.com/Project-Olivaw/olivaw-minidrone) | The XW_Z1 ESP32 mini drone solder kit: soldering manual, Rust firmware, bench app and phone app |
+| [RX-Robo-Rider-Arm](https://github.com/Project-Olivaw/RX-Robo-Rider-Arm) | A custom SO-100 robot arm: setup, assembly and operation (in Spanish) |
+
+## The Olivaw car platform
+
+| Repository | What it is |
+| --- | --- |
+| [olivaw-fw](https://github.com/Project-Olivaw/olivaw-fw) | Car firmware: ESP32, two DC motors, Bluetooth LE control, battery telemetry, lidar and MQTT behind features |
+| [olivaw-pilot](https://github.com/Project-Olivaw/olivaw-pilot) | Phone controller for the car over Bluetooth LE, with the E-stop |
+| [olivaw-hub](https://github.com/Project-Olivaw/olivaw-hub) | Telemetry hub: MQTT broker, ingest, SLAM and a web API in one Rust binary |
+| [olivaw-dashboard](https://github.com/Project-Olivaw/olivaw-dashboard) | Ops view: live map, battery and link health, commands, activity timeline |
+| [olivaw-lidar](https://github.com/Project-Olivaw/olivaw-lidar) | Pure-Rust driver for SLAMTEC RPLIDAR scanners (C1 first) |
+| [olivaw-slam](https://github.com/Project-Olivaw/olivaw-slam) | 2D lidar SLAM in pure Rust, no ROS 2 required |
+
+## Tools and notes
+
+| Repository | What it is |
+| --- | --- |
+| [olivaw-cli](https://github.com/Project-Olivaw/olivaw-cli) | Vendored, editable Rust components for robotics that you own, not a dependency you fight |
+| [website](https://github.com/Project-Olivaw/website) | The project's landing page |
+| [P-Olivaw-Second-Brain](https://github.com/Project-Olivaw/P-Olivaw-Second-Brain) | The project's notes: decisions, hardware, modules and lessons learned |
+| [LeRobot-Second-Brain](https://github.com/Project-Olivaw/LeRobot-Second-Brain) | Notes for an SO-ARM100 leader and follower pair with LeRobot |
+
+Logo, colours and type: [brand](../brand/README.md).

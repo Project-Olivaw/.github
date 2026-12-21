@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../brand/olivaw-lockup-project-dark.png">
-  <img src="../brand/olivaw-lockup-project-light.png" alt="Project Olivaw" width="360">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Project-Olivaw/.github/main/brand/olivaw-lockup-project-dark.png">
+  <img src="https://raw.githubusercontent.com/Project-Olivaw/.github/main/brand/olivaw-lockup-project-light.png" alt="Project Olivaw" width="360">
 </picture>
 
 Project Olivaw is a robotics learning and building project by
@@ -43,4 +43,4 @@ built, and each README says plainly what has been built and what has not.
 | [P-Olivaw-Second-Brain](https://github.com/Project-Olivaw/P-Olivaw-Second-Brain) | The project's notes: decisions, hardware, modules and lessons learned |
 | [LeRobot-Second-Brain](https://github.com/Project-Olivaw/LeRobot-Second-Brain) | Notes for an SO-ARM100 leader and follower pair with LeRobot |
 
-Logo, colours and type: [brand](../brand/README.md).
+Logo, colours and type: [brand](https://github.com/Project-Olivaw/.github/blob/main/brand/README.md).

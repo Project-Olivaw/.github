@@ -14,7 +14,7 @@ built, and each README says plainly what has been built and what has not.
 
 | Repository | What it is |
 | --- | --- |
-| [pendulo](https://github.com/Project-Olivaw/pendulo) | Two-wheel self-balancing robot on stepper motors: filters, PID and LQR derived, simulated and written in Rust |
+| [estel](https://github.com/Project-Olivaw/estel) | E.S.T.E.L. (formerly Péndulo), a two-wheel self-balancing robot on stepper motors: filters, PID and LQR derived, simulated and written in Rust |
 | [Lazaro](https://github.com/Project-Olivaw/Lazaro) | Two servos, an IMU and an ESP32-S2: a robot that learned to stand back up by reinforcement learning, run in integer maths |
 | [jansen-walker](https://github.com/Project-Olivaw/jansen-walker) | 3D printed four-leg Jansen-linkage walker: two TT motors, printed chains, ESP32 |
 | [zancudo](https://github.com/Project-Olivaw/zancudo) | Quadruped on twelve serial bus servos: leg kinematics, parametric gaits and a MuJoCo model, in Rust |

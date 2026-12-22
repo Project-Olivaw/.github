@@ -38,6 +38,7 @@ built, and each README says plainly what has been built and what has not.
 
 | Repository | What it is |
 | --- | --- |
+| [olivaw-voice](https://github.com/Project-Olivaw/olivaw-voice) | Sci-fi droid voice kit for every robot: mood generator, synth, passive buzzer and PAM8403 back ends, MP3 module driver, in Rust |
 | [olivaw-cli](https://github.com/Project-Olivaw/olivaw-cli) | Vendored, editable Rust components for robotics that you own, not a dependency you fight |
 | [website](https://github.com/Project-Olivaw/website) | The project's landing page |
 | [P-Olivaw-Second-Brain](https://github.com/Project-Olivaw/P-Olivaw-Second-Brain) | The project's notes: decisions, hardware, modules and lessons learned |

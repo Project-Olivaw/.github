@@ -34,6 +34,12 @@ built, and each README says plainly what has been built and what has not.
 | [olivaw-lidar](https://github.com/Project-Olivaw/olivaw-lidar) | Pure-Rust driver for SLAMTEC RPLIDAR scanners (C1 first) |
 | [olivaw-slam](https://github.com/Project-Olivaw/olivaw-slam) | 2D lidar SLAM in pure Rust, no ROS 2 required |
 
+## Workshop
+
+| Repository | What it is |
+| --- | --- |
+| [dummy-13-lamp](https://github.com/Project-Olivaw/dummy-13-lamp) | A desk lamp from a 3D printed Dummy 13 figure and a GU10 LED: a first mains wiring guide with meter tests before the wall. Designed, not wired yet |
+
 ## Tools and notes
 
 | Repository | What it is |

@@ -21,7 +21,8 @@ built, and each README says plainly what has been built and what has not.
 | [olivaw-rover](https://github.com/Project-Olivaw/olivaw-rover) | Four-wheel mapping rover: encoder and gyro odometry with an EKF, lidar and depth camera |
 | [olivaw-drone](https://github.com/Project-Olivaw/olivaw-drone) | Palm-sized ESP32-S3 quadcopter as the bench for a flight controller written from scratch in Rust |
 | [olivaw-minidrone](https://github.com/Project-Olivaw/olivaw-minidrone) | The XW_Z1 ESP32 mini drone solder kit: soldering manual, Rust firmware, bench app and phone app |
-| [RX-Robo-Rider-Arm](https://github.com/Project-Olivaw/RX-Robo-Rider-Arm) | A custom SO-100 robot arm: setup, assembly and operation (in Spanish) |
+| [RX-Robo-Rider-Arm](https://github.com/Project-Olivaw/RX-Robo-Rider-Arm) | Two pairs of SO-100 arms: print files, an assembly manual, how servos move between arms, and the software. The first pair works since 2025; the second is sliced |
+| [so100-tools](https://github.com/Project-Olivaw/so100-tools) | M.A.N.I.T.A.S. (working title), tools that an SO-100 arm changes by itself: a printed coupling without motors or magnets, seven tools and a rack. In progress: simulated, not printed |
 
 ## The Olivaw car platform
 

@@ -17,6 +17,8 @@ built, and each README says plainly what has been built and what has not.
 | [estel](https://github.com/Project-Olivaw/estel) | E.S.T.E.L. (formerly Péndulo), a two-wheel self-balancing robot on stepper motors: filters, PID and LQR derived, simulated and written in Rust |
 | [Lazaro](https://github.com/Project-Olivaw/Lazaro) | Two servos, an IMU and an ESP32-S2: a robot that learned to stand back up by reinforcement learning, run in integer maths |
 | [potro](https://github.com/Project-Olivaw/potro) | P.O.T.R.O. (formerly Jansen walker), a 3D printed four-leg Jansen-linkage walker that steps in diagonal pairs like a young horse: two TT motors, printed chains, ESP32 |
+| [scarab](https://github.com/Project-Olivaw/scarab) | S.C.A.R.A.B. (working title), a 3D printed six-legged walker with no servos: one or two TT motors, gears and six printed linkages draw every step. Designed and simulated, not printed |
+| [vigia](https://github.com/Project-Olivaw/vigia) | V.I.G.Í.A. (working title), a very small USB desk robot: one servo, one 0.96 inch display, an ESP32-S2. It nods when your programs have news, and runs the software of [buho](https://github.com/Project-Olivaw/buho). Designed and simulated, not printed |
 | [zancudo](https://github.com/Project-Olivaw/zancudo) | Quadruped on twelve serial bus servos: leg kinematics, parametric gaits and a MuJoCo model, in Rust |
 | [olivaw-rover](https://github.com/Project-Olivaw/olivaw-rover) | Four-wheel mapping rover: encoder and gyro odometry with an EKF, lidar and depth camera |
 | [olivaw-drone](https://github.com/Project-Olivaw/olivaw-drone) | Palm-sized ESP32-S3 quadcopter as the bench for a flight controller written from scratch in Rust |
